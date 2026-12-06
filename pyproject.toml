@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "payoff-quote-check"
+version = "0.1.0"
+description = "Check mortgage payoff quote calculations in local JSON files."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["mortgage", "payoff", "validation", "finance"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+dependencies = []
+
+[project.scripts]
+payoff-quote-check = "payoff_quote_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/payoff-quote-check"
+Repository = "https://github.com/bde-labs/payoff-quote-check"
+Issues = "https://github.com/bde-labs/payoff-quote-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["payoff_quote_check*"]
